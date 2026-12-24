@@ -19,12 +19,6 @@
           "description": "アニメや漫画向けに設計された高精細2倍RCAN超解像モデル。シャープな線と細部の再現に優れています。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 2,
       "contextPixel": 16,
       "speed": "slow",
       "mlpackage": "2x-AnimeSharpV4.mlpackage",
@@ -49,12 +43,6 @@
           "description": "PixelUnshuffleを採用した高速な2倍RCAN超解像モデル。アニメ・漫画のシャープさと処理速度を両立します。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 2,
       "contextPixel": 16,
       "speed": "medium",
       "mlpackage": "2x-AnimeSharpV4_Fast.mlpackage",
@@ -79,12 +67,6 @@
           "description": "アニメーション映像向けに最適化された軽量・高速な4倍SRVGG超解像モデル。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 4,
       "contextPixel": 16,
       "speed": "fast",
       "mlpackage": "realesr-animevideov3_256px.mlpackage",
@@ -109,12 +91,6 @@
           "description": "一般的な画像向けのフル2倍RRDBNet超解像モデル。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 2,
       "contextPixel": 16,
       "speed": "medium",
       "mlpackage": "RealESRGAN_x2plus_256px.mlpackage",
@@ -139,12 +115,6 @@
           "description": "一般的な画像向けのフル4倍RRDBNet超解像モデル。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 4,
       "contextPixel": 16,
       "speed": "slow",
       "mlpackage": "RealESRGAN_x4plus_256px.mlpackage",
@@ -169,12 +139,6 @@
           "description": "アニメや漫画イラスト向けに最適化された軽量4倍RRDBNet超解像モデル。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 4,
       "contextPixel": 16,
       "speed": "medium",
       "mlpackage": "RealESRGAN_x4plus_anime_6B_256px.mlpackage",
@@ -199,12 +163,6 @@
           "description": "PSNR重視の一般的な画像向け4倍RRDBNet超解像モデル。"
         }
       },
-      "inputType": "image",
-      "inputDimension": {
-        "width": 256,
-        "height": 256
-      },
-      "scaleFactor": 4,
       "contextPixel": 16,
       "speed": "slow",
       "mlpackage": "RealESRNet_x4plus_256px.mlpackage",

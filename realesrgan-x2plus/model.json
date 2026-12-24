@@ -17,12 +17,6 @@
       "description": "一般的な画像向けのフル2倍RRDBNet超解像モデル。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 2,
   "contextPixel": 16,
   "speed": "medium",
   "mlpackage": "RealESRGAN_x2plus_256px.mlpackage",

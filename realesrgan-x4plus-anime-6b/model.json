@@ -17,12 +17,6 @@
       "description": "アニメや漫画イラスト向けに最適化された軽量4倍RRDBNet超解像モデル。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 4,
   "contextPixel": 16,
   "speed": "medium",
   "mlpackage": "RealESRGAN_x4plus_anime_6B_256px.mlpackage",

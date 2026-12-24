@@ -17,12 +17,6 @@
       "description": "PixelUnshuffleを採用した高速な2倍RCAN超解像モデル。アニメ・漫画のシャープさと処理速度を両立します。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 2,
   "contextPixel": 16,
   "speed": "medium",
   "mlpackage": "2x-AnimeSharpV4_Fast.mlpackage",
