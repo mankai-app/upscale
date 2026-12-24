@@ -1,0 +1,30 @@
+{
+  "id": "realesrgan-x2plus",
+  "type": "upscale",
+  "name": "Real-ESRGAN x2plus",
+  "description": "Full 2x RRDBNet upscaling model for general images.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "Real-ESRGAN x2plus",
+      "description": "适用于通用图像的完整 2 倍 RRDBNet 超分辨率模型。"
+    },
+    "zh-Hant": {
+      "name": "Real-ESRGAN x2plus",
+      "description": "適用於一般影像的完整 2 倍 RRDBNet 超解析度模型。"
+    },
+    "ja": {
+      "name": "Real-ESRGAN x2plus",
+      "description": "一般的な画像向けのフル2倍RRDBNet超解像モデル。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 2,
+  "contextPixel": 16,
+  "speed": "medium",
+  "mlpackage": "RealESRGAN_x2plus_256px.mlpackage",
+  "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrgan-x2plus/RealESRGAN_x2plus_256px.mlpackage.zip"
+}

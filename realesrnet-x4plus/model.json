@@ -1,0 +1,30 @@
+{
+  "id": "realesrnet-x4plus",
+  "type": "upscale",
+  "name": "Real-ESRNet x4plus",
+  "description": "PSNR-oriented 4x RRDBNet upscaling model for general images.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "Real-ESRNet x4plus",
+      "description": "面向 PSNR 优化的 4 倍 RRDBNet 通用图像超分辨率模型。"
+    },
+    "zh-Hant": {
+      "name": "Real-ESRNet x4plus",
+      "description": "針對 PSNR 最佳化的 4 倍 RRDBNet 一般影像超解析度模型。"
+    },
+    "ja": {
+      "name": "Real-ESRNet x4plus",
+      "description": "PSNR重視の一般的な画像向け4倍RRDBNet超解像モデル。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 4,
+  "contextPixel": 16,
+  "speed": "slow",
+  "mlpackage": "RealESRNet_x4plus_256px.mlpackage",
+  "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrnet-x4plus/RealESRNet_x4plus_256px.mlpackage.zip"
+}

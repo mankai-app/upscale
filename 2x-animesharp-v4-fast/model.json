@@ -1,0 +1,30 @@
+{
+  "id": "2x-animesharp-v4-fast",
+  "type": "upscale",
+  "name": "2x-AnimeSharpV4 Fast",
+  "description": "Faster 2x RCAN PixelUnshuffle super-resolution model for sharp anime and manga artwork.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "2x-AnimeSharpV4 快速版",
+      "description": "基于 PixelUnshuffle 的快速 2 倍 RCAN 超分辨率模型，兼顾动漫漫画锐利度与推理速度。"
+    },
+    "zh-Hant": {
+      "name": "2x-AnimeSharpV4 快速版",
+      "description": "基於 PixelUnshuffle 的快速 2 倍 RCAN 超解析度模型，兼顧動漫漫畫銳利度與推論速度。"
+    },
+    "ja": {
+      "name": "2x-AnimeSharpV4 高速版",
+      "description": "PixelUnshuffleを採用した高速な2倍RCAN超解像モデル。アニメ・漫画のシャープさと処理速度を両立します。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 2,
+  "contextPixel": 16,
+  "speed": "medium",
+  "mlpackage": "2x-AnimeSharpV4_Fast.mlpackage",
+  "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/2x-animesharp-v4-fast/2x-AnimeSharpV4_Fast.mlpackage.zip"
+}

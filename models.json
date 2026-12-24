@@ -1,0 +1,214 @@
+{
+  "models": [
+    {
+      "id": "2x-animesharp-v4",
+      "type": "upscale",
+      "name": "2x-AnimeSharpV4",
+      "description": "High-detail 2x RCAN super-resolution model designed for sharp anime and manga artwork.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "2x-AnimeSharpV4",
+          "description": "面向动漫与漫画的高清晰度 2 倍 RCAN 超分辨率模型，注重锐利线条与细节还原。"
+        },
+        "zh-Hant": {
+          "name": "2x-AnimeSharpV4",
+          "description": "面向動漫與漫畫的高清晰度 2 倍 RCAN 超解析度模型，注重銳利線條與細節還原。"
+        },
+        "ja": {
+          "name": "2x-AnimeSharpV4",
+          "description": "アニメや漫画向けに設計された高精細2倍RCAN超解像モデル。シャープな線と細部の再現に優れています。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 2,
+      "contextPixel": 16,
+      "speed": "slow",
+      "mlpackage": "2x-AnimeSharpV4.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/2x-animesharp-v4/2x-AnimeSharpV4.mlpackage.zip"
+    },
+    {
+      "id": "2x-animesharp-v4-fast",
+      "type": "upscale",
+      "name": "2x-AnimeSharpV4 Fast",
+      "description": "Faster 2x RCAN PixelUnshuffle super-resolution model for sharp anime and manga artwork.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "2x-AnimeSharpV4 快速版",
+          "description": "基于 PixelUnshuffle 的快速 2 倍 RCAN 超分辨率模型，兼顾动漫漫画锐利度与推理速度。"
+        },
+        "zh-Hant": {
+          "name": "2x-AnimeSharpV4 快速版",
+          "description": "基於 PixelUnshuffle 的快速 2 倍 RCAN 超解析度模型，兼顧動漫漫畫銳利度與推論速度。"
+        },
+        "ja": {
+          "name": "2x-AnimeSharpV4 高速版",
+          "description": "PixelUnshuffleを採用した高速な2倍RCAN超解像モデル。アニメ・漫画のシャープさと処理速度を両立します。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 2,
+      "contextPixel": 16,
+      "speed": "medium",
+      "mlpackage": "2x-AnimeSharpV4_Fast.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/2x-animesharp-v4-fast/2x-AnimeSharpV4_Fast.mlpackage.zip"
+    },
+    {
+      "id": "realesr-animevideov3",
+      "type": "upscale",
+      "name": "Real-ESR AnimeVideo v3",
+      "description": "Fast, compact 4x SRVGG upscaling model optimized for anime frames.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Real-ESR 动漫视频 v3",
+          "description": "专为动画画面优化的轻量快速 4 倍 SRVGG 超分辨率模型。"
+        },
+        "zh-Hant": {
+          "name": "Real-ESR 動漫影片 v3",
+          "description": "專為動畫畫面最佳化的輕量快速 4 倍 SRVGG 超解析度模型。"
+        },
+        "ja": {
+          "name": "Real-ESR アニメ動画 v3",
+          "description": "アニメーション映像向けに最適化された軽量・高速な4倍SRVGG超解像モデル。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 4,
+      "contextPixel": 16,
+      "speed": "fast",
+      "mlpackage": "realesr-animevideov3_256px.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesr-animevideov3/realesr-animevideov3_256px.mlpackage.zip"
+    },
+    {
+      "id": "realesrgan-x2plus",
+      "type": "upscale",
+      "name": "Real-ESRGAN x2plus",
+      "description": "Full 2x RRDBNet upscaling model for general images.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Real-ESRGAN x2plus",
+          "description": "适用于通用图像的完整 2 倍 RRDBNet 超分辨率模型。"
+        },
+        "zh-Hant": {
+          "name": "Real-ESRGAN x2plus",
+          "description": "適用於一般影像的完整 2 倍 RRDBNet 超解析度模型。"
+        },
+        "ja": {
+          "name": "Real-ESRGAN x2plus",
+          "description": "一般的な画像向けのフル2倍RRDBNet超解像モデル。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 2,
+      "contextPixel": 16,
+      "speed": "medium",
+      "mlpackage": "RealESRGAN_x2plus_256px.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrgan-x2plus/RealESRGAN_x2plus_256px.mlpackage.zip"
+    },
+    {
+      "id": "realesrgan-x4plus",
+      "type": "upscale",
+      "name": "Real-ESRGAN x4plus",
+      "description": "Full 4x RRDBNet upscaling model for general images.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Real-ESRGAN x4plus",
+          "description": "适用于通用图像的完整 4 倍 RRDBNet 超分辨率模型。"
+        },
+        "zh-Hant": {
+          "name": "Real-ESRGAN x4plus",
+          "description": "適用於一般影像的完整 4 倍 RRDBNet 超解析度模型。"
+        },
+        "ja": {
+          "name": "Real-ESRGAN x4plus",
+          "description": "一般的な画像向けのフル4倍RRDBNet超解像モデル。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 4,
+      "contextPixel": 16,
+      "speed": "slow",
+      "mlpackage": "RealESRGAN_x4plus_256px.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrgan-x4plus/RealESRGAN_x4plus_256px.mlpackage.zip"
+    },
+    {
+      "id": "realesrgan-x4plus-anime-6b",
+      "type": "upscale",
+      "name": "Real-ESRGAN x4plus Anime 6B",
+      "description": "Compact 4x RRDBNet upscaling model optimized for anime and manga illustrations.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Real-ESRGAN x4plus 动漫 6B",
+          "description": "专为动漫和漫画插画优化的轻量 4 倍 RRDBNet 超分辨率模型。"
+        },
+        "zh-Hant": {
+          "name": "Real-ESRGAN x4plus 動漫 6B",
+          "description": "專為動漫與漫畫插畫最佳化的輕量 4 倍 RRDBNet 超解析度模型。"
+        },
+        "ja": {
+          "name": "Real-ESRGAN x4plus アニメ 6B",
+          "description": "アニメや漫画イラスト向けに最適化された軽量4倍RRDBNet超解像モデル。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 4,
+      "contextPixel": 16,
+      "speed": "medium",
+      "mlpackage": "RealESRGAN_x4plus_anime_6B_256px.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrgan-x4plus-anime-6b/RealESRGAN_x4plus_anime_6B_256px.mlpackage.zip"
+    },
+    {
+      "id": "realesrnet-x4plus",
+      "type": "upscale",
+      "name": "Real-ESRNet x4plus",
+      "description": "PSNR-oriented 4x RRDBNet upscaling model for general images.",
+      "localizations": {
+        "zh-Hans": {
+          "name": "Real-ESRNet x4plus",
+          "description": "面向 PSNR 优化的 4 倍 RRDBNet 通用图像超分辨率模型。"
+        },
+        "zh-Hant": {
+          "name": "Real-ESRNet x4plus",
+          "description": "針對 PSNR 最佳化的 4 倍 RRDBNet 一般影像超解析度模型。"
+        },
+        "ja": {
+          "name": "Real-ESRNet x4plus",
+          "description": "PSNR重視の一般的な画像向け4倍RRDBNet超解像モデル。"
+        }
+      },
+      "inputType": "image",
+      "inputDimension": {
+        "width": 256,
+        "height": 256
+      },
+      "scaleFactor": 4,
+      "contextPixel": 16,
+      "speed": "slow",
+      "mlpackage": "RealESRNet_x4plus_256px.mlpackage",
+      "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrnet-x4plus/RealESRNet_x4plus_256px.mlpackage.zip"
+    }
+  ]
+}

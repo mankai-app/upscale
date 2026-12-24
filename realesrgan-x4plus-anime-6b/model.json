@@ -1,0 +1,30 @@
+{
+  "id": "realesrgan-x4plus-anime-6b",
+  "type": "upscale",
+  "name": "Real-ESRGAN x4plus Anime 6B",
+  "description": "Compact 4x RRDBNet upscaling model optimized for anime and manga illustrations.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "Real-ESRGAN x4plus 动漫 6B",
+      "description": "专为动漫和漫画插画优化的轻量 4 倍 RRDBNet 超分辨率模型。"
+    },
+    "zh-Hant": {
+      "name": "Real-ESRGAN x4plus 動漫 6B",
+      "description": "專為動漫與漫畫插畫最佳化的輕量 4 倍 RRDBNet 超解析度模型。"
+    },
+    "ja": {
+      "name": "Real-ESRGAN x4plus アニメ 6B",
+      "description": "アニメや漫画イラスト向けに最適化された軽量4倍RRDBNet超解像モデル。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 4,
+  "contextPixel": 16,
+  "speed": "medium",
+  "mlpackage": "RealESRGAN_x4plus_anime_6B_256px.mlpackage",
+  "downloadUrl": "https://raw.githubusercontent.com/mankai-app/upscale/dist/realesrgan-x4plus-anime-6b/RealESRGAN_x4plus_anime_6B_256px.mlpackage.zip"
+}
