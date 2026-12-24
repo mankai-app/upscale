@@ -1,0 +1,29 @@
+{
+  "id": "realesrgan-x4plus",
+  "type": "upscale",
+  "name": "Real-ESRGAN x4plus",
+  "description": "Full 4x RRDBNet upscaling model for general images.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "Real-ESRGAN x4plus",
+      "description": "适用于通用图像的完整 4 倍 RRDBNet 超分辨率模型。"
+    },
+    "zh-Hant": {
+      "name": "Real-ESRGAN x4plus",
+      "description": "適用於一般影像的完整 4 倍 RRDBNet 超解析度模型。"
+    },
+    "ja": {
+      "name": "Real-ESRGAN x4plus",
+      "description": "一般的な画像向けのフル4倍RRDBNet超解像モデル。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 4,
+  "contextPixel": 16,
+  "speed": "slow",
+  "mlpackage": "RealESRGAN_x4plus_256px.mlpackage"
+}

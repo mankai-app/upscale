@@ -1,0 +1,29 @@
+{
+  "id": "realesr-animevideov3",
+  "type": "upscale",
+  "name": "Real-ESR AnimeVideo v3",
+  "description": "Fast, compact 4x SRVGG upscaling model optimized for anime frames.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "Real-ESR 动漫视频 v3",
+      "description": "专为动画画面优化的轻量快速 4 倍 SRVGG 超分辨率模型。"
+    },
+    "zh-Hant": {
+      "name": "Real-ESR 動漫影片 v3",
+      "description": "專為動畫畫面最佳化的輕量快速 4 倍 SRVGG 超解析度模型。"
+    },
+    "ja": {
+      "name": "Real-ESR アニメ動画 v3",
+      "description": "アニメーション映像向けに最適化された軽量・高速な4倍SRVGG超解像モデル。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 4,
+  "contextPixel": 16,
+  "speed": "fast",
+  "mlpackage": "realesr-animevideov3_256px.mlpackage"
+}

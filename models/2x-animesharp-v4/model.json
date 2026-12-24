@@ -1,0 +1,29 @@
+{
+  "id": "2x-animesharp-v4",
+  "type": "upscale",
+  "name": "2x-AnimeSharpV4",
+  "description": "High-detail 2x RCAN super-resolution model designed for sharp anime and manga artwork.",
+  "localizations": {
+    "zh-Hans": {
+      "name": "2x-AnimeSharpV4",
+      "description": "面向动漫与漫画的高清晰度 2 倍 RCAN 超分辨率模型，注重锐利线条与细节还原。"
+    },
+    "zh-Hant": {
+      "name": "2x-AnimeSharpV4",
+      "description": "面向動漫與漫畫的高清晰度 2 倍 RCAN 超解析度模型，注重銳利線條與細節還原。"
+    },
+    "ja": {
+      "name": "2x-AnimeSharpV4",
+      "description": "アニメや漫画向けに設計された高精細2倍RCAN超解像モデル。シャープな線と細部の再現に優れています。"
+    }
+  },
+  "inputType": "image",
+  "inputDimension": {
+    "width": 256,
+    "height": 256
+  },
+  "scaleFactor": 2,
+  "contextPixel": 16,
+  "speed": "slow",
+  "mlpackage": "2x-AnimeSharpV4.mlpackage"
+}
