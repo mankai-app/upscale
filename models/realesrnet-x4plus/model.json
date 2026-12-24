@@ -17,12 +17,6 @@
       "description": "PSNR重視の一般的な画像向け4倍RRDBNet超解像モデル。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 4,
   "contextPixel": 16,
   "speed": "slow",
   "mlpackage": "RealESRNet_x4plus_256px.mlpackage"

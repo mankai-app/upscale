@@ -17,12 +17,6 @@
       "description": "アニメや漫画向けに設計された高精細2倍RCAN超解像モデル。シャープな線と細部の再現に優れています。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 2,
   "contextPixel": 16,
   "speed": "slow",
   "mlpackage": "2x-AnimeSharpV4.mlpackage"

@@ -17,12 +17,6 @@
       "description": "アニメーション映像向けに最適化された軽量・高速な4倍SRVGG超解像モデル。"
     }
   },
-  "inputType": "image",
-  "inputDimension": {
-    "width": 256,
-    "height": 256
-  },
-  "scaleFactor": 4,
   "contextPixel": 16,
   "speed": "fast",
   "mlpackage": "realesr-animevideov3_256px.mlpackage"

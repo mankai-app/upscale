@@ -20,14 +20,10 @@ REQUIRED_FIELDS = {
     "name",
     "description",
     "localizations",
-    "inputType",
-    "inputDimension",
-    "scaleFactor",
     "contextPixel",
     "speed",
     "mlpackage",
 }
-VALID_INPUT_TYPES = {"image", "multiArray"}
 VALID_SPEEDS = {"fast", "medium", "slow"}
 
 
@@ -98,24 +94,9 @@ def validate_model_metadata(model_dir: Path, meta: dict[str, Any]) -> None:
         raise ValueError(
             f"{model_dir.name}/model.json has invalid type '{meta['type']}' (expected 'upscale')"
         )
-    if meta["inputType"] not in VALID_INPUT_TYPES:
-        raise ValueError(
-            f"{model_dir.name}/model.json has invalid inputType '{meta['inputType']}'"
-        )
     if meta["speed"] not in VALID_SPEEDS:
         raise ValueError(
             f"{model_dir.name}/model.json has invalid speed '{meta['speed']}'"
-        )
-    dim = meta["inputDimension"]
-    if (
-        not isinstance(dim, dict)
-        or not isinstance(dim.get("width"), int)
-        or not isinstance(dim.get("height"), int)
-        or dim["width"] <= 0
-        or dim["height"] <= 0
-    ):
-        raise ValueError(
-            f"{model_dir.name}/model.json has invalid inputDimension: {dim}"
         )
 
 
